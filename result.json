@@ -1,0 +1,9 @@
+{
+  "action_ids": ["A1", "A5", "A6"],
+  "energy_remaining": 1500.00,
+  "energy_percent": 30.00,
+  "consumption": 135.00,
+  "hours_remaining": 11.11,
+  "colony_hours": 11.11,
+  "mission_status": "STABILIZED"
+}
